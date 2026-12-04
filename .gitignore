@@ -1,0 +1,9 @@
+out/
+*.log
+izvjestaj*.txt
+.idea/
+*.iml
+.DS_Store
+mongo.uri
+atlas-credentials.env
+.env
